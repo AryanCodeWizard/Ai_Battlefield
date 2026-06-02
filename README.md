@@ -5,7 +5,7 @@
 ### Autonomous Offline Tactical Intelligence System for Modern Warfare Simulation
 
 <p align="center">
-  <img width="1618" height="814" alt="image" src="https://github.com/user-attachments/assets/936741c0-f41a-4d5e-975e-958e52b0c4b3" />
+  <img width="1618" height="814" alt="AI Battlefield Co-Pilot preview" src="frontend/src/assets/hero.png" />
 </p>
 
 ![React](https://img.shields.io/badge/Frontend-React-blue?style=for-the-badge)
